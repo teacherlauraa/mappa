@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizzatore Mappa - Schermo Intero</title>
+    <style>
+        /* Rimuove i margini predefiniti e blocca lo scorrimento della pagina */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden; 
+            background-color: #222; /* Sfondo scuro per far risaltare la mappa */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Contenitore per l'immagine */
+        .container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px; /* Piccolo margine di sicurezza */
+            box-sizing: border-box;
+        }
+
+        /* Forza l'immagine a stare dentro lo schermo mantenendo le proporzioni */
+        img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain; /* Fondamentale: evita distorsioni e tagli */
+            display: block;
+            box-shadow: 0 0 30px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="mappa.png" alt="Mappa del Super-Fumetto Digitale">
+    </div>
+
+</body>
+</html>
